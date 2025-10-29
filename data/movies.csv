@@ -1,0 +1,6 @@
+movie_id,title,overview,genres,year,language,poster_url,runtime
+1,Inception,"A thief who steals corporate secrets through dream-sharing tech is given the inverse task of planting an idea.",sci-fi|thriller,2010,en,https://image.tmdb.org/t/p/w342/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg,148
+2,Interstellar,"A group of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",sci-fi|adventure|drama,2014,en,https://image.tmdb.org/t/p/w342/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg,169
+3,The Martian,"An astronaut becomes stranded on Mars and must rely on his ingenuity to find a way to signal to Earth that he is alive.",sci-fi|drama,2015,en,https://image.tmdb.org/t/p/w342/5aGhaIHYuQbqlHWvWYqMCnj40y2.jpg,144
+4,Arrival,"A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",sci-fi|drama,2016,en,https://image.tmdb.org/t/p/w342/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg,116
+5,Guardians of the Galaxy,"A group of intergalactic criminals must pull together to stop a fanatical warrior.",action|comedy|sci-fi,2014,en,https://image.tmdb.org/t/p/w342/y31QB9kn3XSudA15tV7UWQ9XLuW.jpg,121

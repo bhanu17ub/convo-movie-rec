@@ -1,0 +1,52 @@
+[
+  {
+    "movie_id": 1,
+    "title": "Inception",
+    "overview": "A thief who steals corporate secrets through dream-sharing tech is given the inverse task of planting an idea.",
+    "genres": "sci-fi|thriller",
+    "year": 2010,
+    "language": "en",
+    "poster_url": "https://image.tmdb.org/t/p/w342/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg",
+    "runtime": 148
+  },
+  {
+    "movie_id": 2,
+    "title": "Interstellar",
+    "overview": "A group of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "genres": "sci-fi|adventure|drama",
+    "year": 2014,
+    "language": "en",
+    "poster_url": "https://image.tmdb.org/t/p/w342/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg",
+    "runtime": 169
+  },
+  {
+    "movie_id": 3,
+    "title": "The Martian",
+    "overview": "An astronaut becomes stranded on Mars and must rely on his ingenuity to find a way to signal to Earth that he is alive.",
+    "genres": "sci-fi|drama",
+    "year": 2015,
+    "language": "en",
+    "poster_url": "https://image.tmdb.org/t/p/w342/5aGhaIHYuQbqlHWvWYqMCnj40y2.jpg",
+    "runtime": 144
+  },
+  {
+    "movie_id": 4,
+    "title": "Arrival",
+    "overview": "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
+    "genres": "sci-fi|drama",
+    "year": 2016,
+    "language": "en",
+    "poster_url": "https://image.tmdb.org/t/p/w342/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg",
+    "runtime": 116
+  },
+  {
+    "movie_id": 5,
+    "title": "Guardians of the Galaxy",
+    "overview": "A group of intergalactic criminals must pull together to stop a fanatical warrior.",
+    "genres": "action|comedy|sci-fi",
+    "year": 2014,
+    "language": "en",
+    "poster_url": "https://image.tmdb.org/t/p/w342/y31QB9kn3XSudA15tV7UWQ9XLuW.jpg",
+    "runtime": 121
+  }
+]

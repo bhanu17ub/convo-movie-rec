@@ -1,0 +1,14 @@
+paths:
+  csv: data/movies.csv
+  tfidf_vectorizer: data/tfidf.pkl
+  tfidf_matrix: data/tfidf_matrix.npz
+  bm25_index: data/bm25.pkl
+  manifest: data/manifest.json
+
+weights:
+  tfidf: 0.6
+  bm25: 0.4
+
+build:
+  make_tfidf: true
+  make_bm25: true
